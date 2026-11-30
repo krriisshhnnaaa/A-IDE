@@ -1,5 +1,5 @@
 {
-  "tests": 10,
+  "tests": 17,
   "name": "AllTests",
   "testsuites": [
     {
@@ -63,7 +63,7 @@
     },
     {
       "name": "EditorTest",
-      "tests": 3,
+      "tests": 4,
       "testsuite": [
         {
           "name": "InsertAutoIndentAndUndoRedo",
@@ -79,6 +79,59 @@
           "name": "DirtyQuitProtectionAndSaveQuit",
           "file": "\/home\/krishnang\/startup\/code\/main\/tests\/EditorTest.cpp",
           "line": 108
+        },
+        {
+          "name": "GenCommandInvokesHandlerAndReportsErrors",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/EditorTest.cpp",
+          "line": 139
+        }
+      ]
+    },
+    {
+      "name": "ConfigManagerTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "LoadsAndSavesEnvFile",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/ContextGenTest.cpp",
+          "line": 59
+        },
+        {
+          "name": "FallsBackToAgyInfoWhenEnvMissing",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/ContextGenTest.cpp",
+          "line": 77
+        }
+      ]
+    },
+    {
+      "name": "OutputParserTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ParsesFencedAndDirectJsonResponses",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/ContextGenTest.cpp",
+          "line": 87
+        },
+        {
+          "name": "ReportsApiErrorsAndMalformedJson",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/ContextGenTest.cpp",
+          "line": 114
+        }
+      ]
+    },
+    {
+      "name": "ContextGeneratorTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ExecutesJqSendsBundleSavesEnggAndDeletesTempJson",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/ContextGenTest.cpp",
+          "line": 124
+        },
+        {
+          "name": "CleansUpTempJsonOnApiFailure",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/ContextGenTest.cpp",
+          "line": 188
         }
       ]
     }

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/krishnang/startup/code/main/build/_deps/imgui-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

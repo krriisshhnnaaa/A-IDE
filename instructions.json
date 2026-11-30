@@ -1,0 +1,25 @@
+{
+  "prompt": "Analyze the provided source code file and generate four contextual artifacts for future AI-assisted development. Base all information strictly on the provided source code. Do not fabricate functions, dependencies, schemas, assumptions, invariants, or behaviors. Distinguish directly observed facts from inferred information. Avoid unnecessary duplication between artifacts. Preserve exact identifiers, signatures, naming conventions, and relevant code references. If information cannot be established from the source code, explicitly mark it as unknown, unavailable, or empty. Follow the artifact specifications provided in barebones.json and return the generated artifacts in the required structured format.",
+  "files": [
+    "file.info",
+    "meta.file.info",
+    "gotcha.file.context",
+    "agent.context"
+  ],
+  "file1": {
+    "name": "file.info",
+    "instructions": "Generate a concise interface and identity overview of the source file. Include the programming language, file role, exported functions and classes, relevant libraries, function and class signatures, naming conventions, error handling behavior, and pointers to relevant locations or elements within the file. Prioritize information that helps another agent understand how to interact with or use this file."
+  },
+  "file2": {
+    "name": "meta.file.info",
+    "instructions": "Generate a structural and implementation-oriented metadata record for the source file. Include dependencies, imported functions, internal modules, data shapes, schemas, models, constants, enums, configuration keys, environment variables, side effects, file I/O, global state, database access, and the file's role within the overall architecture. Include only information supported by the source code."
+  },
+  "file3": {
+    "name": "gotcha.file.context",
+    "instructions": "Identify potentially fragile or important implementation details that future coding agents must be aware of before modifying the source file. Include TODOs, FIXME markers, comments, deprecated markers, assumptions, invariants, hidden constraints, edge cases, and warnings. Distinguish explicit comments or documented constraints from inferred constraints. Do not invent potential problems."
+  },
+  "file4": {
+    "name": "agent.context",
+    "instructions": "Generate operational context for future coding agents working with this file. Include its contribution to the codebase, modification guidance, change boundaries, relevant commit context, commit message conventions where evident, potential breaking changes, and considerations for modifying the file independently or as part of a larger feature. Keep the information actionable and concise."
+  }
+}

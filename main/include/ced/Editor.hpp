@@ -6,7 +6,9 @@
 #include "ced/Syntax.hpp"
 #include "ced/UndoStack.hpp"
 
+#include <functional>
 #include <string>
+#include <utility>
 #include <vector>
 
 namespace ced {
@@ -24,9 +26,12 @@ enum class EditorMode {
  */
 class Editor {
 public:
+    using GenHandler = std::function<std::pair<bool, std::string>(const std::string& filePath)>;
+
     Editor();
 
     bool openFile(const std::string& path);
+    void setGenHandler(GenHandler handler) { genHandler_ = std::move(handler); }
 
     void handleKey(KeyEvent event, TerminalSize viewSize);
     void ensureCursorVisible(TerminalSize viewSize);
@@ -102,6 +107,7 @@ private:
     bool statusIsError_ = false;
     bool showLineNumbers_ = true;
     bool shouldQuit_ = false;
+    GenHandler genHandler_;
 };
 
 } // namespace ced

@@ -88,4 +88,67 @@ set_tests_properties([=[EditorTest.DirtyQuitProtectionAndSaveQuit]=]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
 )
-set(editor_tests_TESTS [==[BufferTest.LoadSaveRoundTrip]==] [==[BufferTest.SearchForwardAndBackwardWithWrap]==] [==[UndoStackTest.GroupedUndoAndRedo]==] [==[SyntaxTest.LanguageDetection]==] [==[SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments]==] [==[SyntaxTest.OverlaysSearchMatches]==] [==[InputDecoderTest.ParsesEscapeAndArrowSequences]==] [==[EditorTest.InsertAutoIndentAndUndoRedo]==] [==[EditorTest.MotionsYankDeletePasteAndSearch]==] [==[EditorTest.DirtyQuitProtectionAndSaveQuit]==])
+add_test([=[EditorTest.GenCommandInvokesHandlerAndReportsErrors]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=EditorTest.GenCommandInvokesHandlerAndReportsErrors]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[EditorTest.GenCommandInvokesHandlerAndReportsErrors]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:139]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[ConfigManagerTest.LoadsAndSavesEnvFile]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=ConfigManagerTest.LoadsAndSavesEnvFile]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ConfigManagerTest.LoadsAndSavesEnvFile]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:59]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:77]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[OutputParserTest.ParsesFencedAndDirectJsonResponses]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=OutputParserTest.ParsesFencedAndDirectJsonResponses]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[OutputParserTest.ParsesFencedAndDirectJsonResponses]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:87]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[OutputParserTest.ReportsApiErrorsAndMalformedJson]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=OutputParserTest.ReportsApiErrorsAndMalformedJson]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[OutputParserTest.ReportsApiErrorsAndMalformedJson]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:114]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:124]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[ContextGeneratorTest.CleansUpTempJsonOnApiFailure]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=ContextGeneratorTest.CleansUpTempJsonOnApiFailure]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ContextGeneratorTest.CleansUpTempJsonOnApiFailure]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:188]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+set(editor_tests_TESTS [==[BufferTest.LoadSaveRoundTrip]==] [==[BufferTest.SearchForwardAndBackwardWithWrap]==] [==[UndoStackTest.GroupedUndoAndRedo]==] [==[SyntaxTest.LanguageDetection]==] [==[SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments]==] [==[SyntaxTest.OverlaysSearchMatches]==] [==[InputDecoderTest.ParsesEscapeAndArrowSequences]==] [==[EditorTest.InsertAutoIndentAndUndoRedo]==] [==[EditorTest.MotionsYankDeletePasteAndSearch]==] [==[EditorTest.DirtyQuitProtectionAndSaveQuit]==] [==[EditorTest.GenCommandInvokesHandlerAndReportsErrors]==] [==[ConfigManagerTest.LoadsAndSavesEnvFile]==] [==[ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing]==] [==[OutputParserTest.ParsesFencedAndDirectJsonResponses]==] [==[OutputParserTest.ReportsApiErrorsAndMalformedJson]==] [==[ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson]==] [==[ContextGeneratorTest.CleansUpTempJsonOnApiFailure]==])

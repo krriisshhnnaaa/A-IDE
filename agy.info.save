@@ -1,0 +1,21 @@
+IDE Components	Required?	WhyBasic IDE UI	Yes	Show the feature within the IDE
+Code editor	Yes	Display the code being analyzed
+File selection	Yes	Select the file whose context is generated
+Context Generation button	Yes	Trigger the workflow
+Instruction/prompt system	Yes	Define what each generated file should contain
+API integration	Yes	Generate content through an LLM
+Output parser	Yes	Separate model output into three artifacts
+File writer	Yes	Write the .arch, .info, .context files
+Output viewer	Yes	Display generated artifacts
+API key configuration	Yes	Authenticate with the provider
+Error handling	Yes	Handle malformed output, failed calls and timeouts
+
+
+
+Basic IDE UI {
+
+
+
+
+
+}

@@ -1,0 +1,15 @@
+{
+  "change_boundaries": "Central orchestration file. Changes to the event loop, terminal handling, or how dependencies are initialized will have application-wide effects.",
+  "commit_context": "Contributes to the setup of the main application lifecycle and the integration of the AI generation feature.",
+  "commit_message_conventions": "Unknown (not evident from source).",
+  "modification_guidance": [
+    "When adding new global features, they should typically be initialized here and injected into the Editor or event loop.",
+    "Ensure terminal.pollResize() remains before terminal.size() calls to prevent rendering artifacts.",
+    "Error handling in main should remain broad to catch all unhandled exceptions from sub-systems."
+  ],
+  "potentially_breaking_changes": [
+    "Altering the findWorkspaceRoot logic may break config loading and context generation.",
+    "Changing the order of calls in the main while loop (poll, render, handle) can break the UI synchronization.",
+    "Modifying the lambda signature in setGenHandler will require updates in the Editor class."
+  ]
+}

@@ -136,5 +136,36 @@ TEST(EditorTest, DirtyQuitProtectionAndSaveQuit) {
     std::filesystem::remove(path);
 }
 
+TEST(EditorTest, GenCommandInvokesHandlerAndReportsErrors) {
+    const auto path = std::filesystem::temp_directory_path() / "ced_editor_gen_test.cpp";
+    std::filesystem::remove(path);
+
+    Editor ed;
+    // :gen without file name should fail cleanly.
+    sendText(ed, ":gen");
+    ed.handleKey({KeyCode::Enter, 0}, kView);
+    EXPECT_TRUE(ed.statusIsError());
+
+    ed.openFile(path.string());
+    ed.handleKey({KeyCode::Char, 'i'}, kView);
+    sendText(ed, "int g = 1;");
+    ed.handleKey({KeyCode::Escape, 0}, kView);
+
+    std::string calledWith;
+    ed.setGenHandler([&](const std::string& p) -> std::pair<bool, std::string> {
+        calledWith = p;
+        return {true, "Generated in engg/"};
+    });
+
+    sendText(ed, ":gen");
+    ed.handleKey({KeyCode::Enter, 0}, kView);
+    EXPECT_FALSE(ed.statusIsError());
+    EXPECT_EQ(calledWith, path.string());
+    EXPECT_EQ(ed.statusMessage(), "Generated in engg/");
+    EXPECT_FALSE(ed.buffer().isDirty());
+
+    std::filesystem::remove(path);
+}
+
 } // namespace
 } // namespace ced

@@ -1,0 +1,29 @@
+{
+  "error_handling": "Uses a top-level try-catch block in main to catch std::exception and log to std::cerr. findWorkspaceRoot uses std::error_code to handle filesystem errors gracefully.",
+  "exported_classes": "None",
+  "exported_functions": "int main(int argc, char* argv[])",
+  "language": "C++",
+  "libraries": [
+    "filesystem",
+    "iostream",
+    "stdexcept",
+    "ced/ConfigManager.hpp",
+    "ced/ContextGenerator.hpp",
+    "ced/Editor.hpp",
+    "ced/GeminiClient.hpp",
+    "ced/Input.hpp",
+    "ced/PosixTerminal.hpp",
+    "ced/Renderer.hpp"
+  ],
+  "naming_style": "Namespaces and classes use PascalCase (ced, PosixTerminal). Functions and variables use camelCase (findWorkspaceRoot, workspaceRoot). Constants/Enums use PascalCase or mixed (KeyCode::None).",
+  "pointers": [
+    "main (line 33): Application entry and event loop.",
+    "findWorkspaceRoot (line 15): Internal helper for identifying project root.",
+    "editor.setGenHandler (line 39): Configuration and AI context generation setup."
+  ],
+  "role": "Entry point for the 'ced' editor application. Orchestrates terminal initialization, the editor loop, input handling, rendering, and AI context generation integration.",
+  "signatures": [
+    "int main(int argc, char* argv[])",
+    "static std::filesystem::path findWorkspaceRoot()"
+  ]
+}

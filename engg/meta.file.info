@@ -1,0 +1,52 @@
+{
+  "architectural_role": "Main orchestration component. It initializes the UI layer (PosixTerminal), the domain layer (Editor), and wires up the AI service (ContextGenerator) via a callback mechanism.",
+  "config_keys": "None explicitly referenced in this file; delegated to ConfigManager.",
+  "constants": "6 (max directory depth search in findWorkspaceRoot).",
+  "data_shapes": [
+    "ced::TerminalSize",
+    "ced::KeyEvent",
+    "ced::ApiConfig",
+    "std::pair<bool, std::string>"
+  ],
+  "database_access": "None",
+  "dependencies": [
+    "ced/ConfigManager.hpp",
+    "ced/ContextGenerator.hpp",
+    "ced/Editor.hpp",
+    "ced/GeminiClient.hpp",
+    "ced/Input.hpp",
+    "ced/PosixTerminal.hpp",
+    "ced/Renderer.hpp"
+  ],
+  "enums": [
+    "ced::KeyCode"
+  ],
+  "environment_variables": "None",
+  "file_io": "Checks existence of 'instructions.json' and 'barebones.json' to locate workspace root. Calls editor.openFile.",
+  "global_state": "None (uses local stack allocation for terminal and editor).",
+  "imported_functions": [
+    "ced::ConfigManager::load",
+    "ced::ContextGenerator::generate",
+    "ced::Renderer::render",
+    "ced::InputDecoder::readKey"
+  ],
+  "internal_modules": [
+    "ced::PosixTerminal",
+    "ced::Editor",
+    "ced::Renderer",
+    "ced::InputDecoder",
+    "ced::ConfigManager",
+    "ced::ContextGenerator",
+    "ced::CurlGeminiTransport"
+  ],
+  "models": [
+    "ced::Editor"
+  ],
+  "schemas": "None",
+  "side_effects": [
+    "Initializes and controls terminal state.",
+    "Writes to standard error on failure.",
+    "Performs network requests via CurlGeminiTransport (inside lambda).",
+    "Writes output to 'engg/' directory via ContextGenerator."
+  ]
+}

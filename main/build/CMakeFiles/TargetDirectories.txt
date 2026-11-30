@@ -1,5 +1,8 @@
+/home/krishnang/startup/code/main/build/CMakeFiles/context_core.dir
 /home/krishnang/startup/code/main/build/CMakeFiles/editor_core.dir
+/home/krishnang/startup/code/main/build/CMakeFiles/imgui_sdl2_gl3.dir
 /home/krishnang/startup/code/main/build/CMakeFiles/ced.dir
+/home/krishnang/startup/code/main/build/CMakeFiles/ced_ide.dir
 /home/krishnang/startup/code/main/build/CMakeFiles/editor_tests.dir
 /home/krishnang/startup/code/main/build/CMakeFiles/test.dir
 /home/krishnang/startup/code/main/build/CMakeFiles/edit_cache.dir

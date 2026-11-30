@@ -1,0 +1,62 @@
+{
+  "description": "Defines the structure, scope, and required information of each contextual artifact generated from a source code file. These definitions serve as output constraints for the AI context generation process.",
+  "file1": {
+    "name": "file.info",
+    "description": "An interface and identity overview of the source file, intended to help a developer or AI agent quickly understand its purpose, exposed interfaces, and conventions.",
+    "fields": {
+      "language": "The programming language in which the source file is written.",
+      "role": "The primary purpose and responsibility of the source file within the codebase.",
+      "exported_functions": "Functions explicitly exported or made available for external use by other modules.",
+      "exported_classes": "Classes explicitly exported or made available for external use by other modules.",
+      "libraries": "Libraries and packages directly used by the source file.",
+      "signatures": "Function, method, class, interface, or other relevant signatures, including parameter types and return types where available.",
+      "naming_style": "Naming conventions used for functions, variables, classes, constants, methods, and other identifiers.",
+      "error_handling": "Known error states, error triggers, exceptions, validation failures, and mechanisms used to handle errors.",
+      "pointers": "Relevant locations, identifiers, line references, or structural elements within the source file that help locate important functionality."
+    }
+  },
+  "file2": {
+    "name": "meta.file.info",
+    "description": "A structural and implementation-oriented metadata record describing the internal composition, relationships, resources, and interactions of the source file.",
+    "fields": {
+      "dependencies": "External packages, libraries, modules, resources, or systems that the source file depends upon.",
+      "imported_functions": "Functions, methods, or callable entities imported from other modules or packages.",
+      "internal_modules": "Internal project modules or components referenced by the source file.",
+      "data_shapes": "Structures and representations of data used, created, consumed, passed, or returned by the source file.",
+      "schemas": "Schemas, validation structures, serialization formats, or defined data contracts used by the source file.",
+      "models": "Data models, object models, domain models, classes, or model structures referenced or defined by the source file.",
+      "constants": "Constant values or immutable definitions declared or used by the source file.",
+      "enums": "Enumerations or fixed sets of named values declared or used by the source file.",
+      "config_keys": "Configuration keys or configuration values referenced by the source file.",
+      "environment_variables": "Environment variables accessed, required, or referenced by the source file.",
+      "side_effects": "Actions performed by the source file that affect state or external systems beyond returning values, including state mutation, process execution, network requests, and external interactions.",
+      "file_io": "File system interactions, including reading, writing, creating, deleting, or modifying files.",
+      "global_state": "Global variables, shared state, module-level mutable state, or externally accessible state used or modified by the source file.",
+      "database_access": "Database interactions, queries, connections, transactions, data access methods, or database-related resources.",
+      "architectural_role": "The source file's role, relationships, responsibilities, and contribution within the broader application architecture."
+    }
+  },
+  "file3": {
+    "name": "gotcha.file.context",
+    "description": "A risk-awareness and constraint record intended to preserve fragile, non-obvious, or important implementation details that future agents must consider before modifying the source file.",
+    "fields": {
+      "todos": "TODO, FIXME, HACK, XXX, or similar markers indicating unfinished work, potential improvements, or known issues.",
+      "comments": "Comments that reveal important implementation details, unusual behavior, warnings, limitations, or contextual information not immediately obvious from the code.",
+      "deprecated_markers": "Deprecated functions, methods, classes, APIs, patterns, dependencies, or explicitly marked obsolete implementations.",
+      "assumptions": "Assumptions made by the implementation about inputs, environment, dependencies, state, execution order, or other conditions.",
+      "invariants": "Conditions, properties, state relationships, or behaviors that must remain true for the implementation to function correctly.",
+      "warnings": "Potentially fragile behavior, hidden constraints, edge cases, implementation caveats, or modification risks identified from the source code."
+    }
+  },
+  "file4": {
+    "name": "agent.context",
+    "description": "Actionable operational context intended to guide future AI coding agents when interacting with, modifying, refactoring, extending, or committing changes involving the source file.",
+    "fields": {
+      "modification_guidance": "Guidance on how the file should be modified, extended, refactored, or maintained while respecting its implementation and architectural role.",
+      "change_boundaries": "The scope of changes that can reasonably be made to the file independently and areas where changes may require modifications to other files or components.",
+      "commit_context": "Context describing the file's contribution to features, functionality, or architectural components that may be useful when preparing commits.",
+      "commit_message_conventions": "Relevant commit message formats, naming patterns, categorization, or conventions identifiable from the source code or available project context.",
+      "potentially_breaking_changes": "Changes to the file that could affect other components, interfaces, dependencies, contracts, workflows, or behavior."
+    }
+  }
+}

@@ -1034,6 +1034,29 @@ void Editor::executeCommand(const std::string& rawCmd) {
         return;
     }
 
+    if (verb == "gen") {
+        const std::string targetPath = arg.empty() ? buffer_.filePath() : arg;
+        if (targetPath.empty()) {
+            setStatus("No file name (save with :w <file> first)", true);
+            return;
+        }
+        if (buffer_.isDirty() && arg.empty()) {
+            std::size_t bytes = 0;
+            std::string err;
+            if (!buffer_.saveToFile(targetPath, bytes, err)) {
+                setStatus(err, true);
+                return;
+            }
+        }
+        if (!genHandler_) {
+            setStatus("Context generator is not configured", true);
+            return;
+        }
+        auto [ok, msg] = genHandler_(targetPath);
+        setStatus(msg, !ok);
+        return;
+    }
+
     if (verb == "set") {
         if (arg == "number" || arg == "nu") {
             showLineNumbers_ = true;
