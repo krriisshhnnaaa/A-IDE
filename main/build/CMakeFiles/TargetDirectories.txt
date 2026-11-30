@@ -1,0 +1,6 @@
+/home/krishnang/startup/code/main/build/CMakeFiles/editor_core.dir
+/home/krishnang/startup/code/main/build/CMakeFiles/ced.dir
+/home/krishnang/startup/code/main/build/CMakeFiles/editor_tests.dir
+/home/krishnang/startup/code/main/build/CMakeFiles/test.dir
+/home/krishnang/startup/code/main/build/CMakeFiles/edit_cache.dir
+/home/krishnang/startup/code/main/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,11 @@
+BufferTest.LoadSaveRoundTrip 1 0.00288053
+BufferTest.SearchForwardAndBackwardWithWrap 1 0.00238824
+UndoStackTest.GroupedUndoAndRedo 1 0.00160186
+SyntaxTest.LanguageDetection 1 0.00139065
+SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments 1 0.00135009
+SyntaxTest.OverlaysSearchMatches 1 0.00186627
+InputDecoderTest.ParsesEscapeAndArrowSequences 1 0.00197793
+EditorTest.InsertAutoIndentAndUndoRedo 1 0.00241414
+EditorTest.MotionsYankDeletePasteAndSearch 1 0.00191997
+EditorTest.DirtyQuitProtectionAndSaveQuit 1 0.00216251
+---

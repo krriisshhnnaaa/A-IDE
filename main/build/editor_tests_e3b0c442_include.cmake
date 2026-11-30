@@ -1,0 +1,5 @@
+if(EXISTS "/home/krishnang/startup/code/main/build/editor_tests_e3b0c442_tests.cmake")
+  include("/home/krishnang/startup/code/main/build/editor_tests_e3b0c442_tests.cmake")
+else()
+  add_test(editor_tests_NOT_BUILT editor_tests_NOT_BUILT)
+endif()

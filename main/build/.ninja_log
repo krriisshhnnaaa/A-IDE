@@ -1,0 +1,17 @@
+# ninja log v7
+2	408	1796021103674225880	CMakeFiles/editor_core.dir/src/Input.cpp.o	36cdaf3b3ee6b27c
+3	822	1796021103675134408	CMakeFiles/ced.dir/src/PosixTerminal.cpp.o	92a6edc33209c80d
+2	1051	1796021103674830998	CMakeFiles/ced.dir/src/main.cpp.o	c0cb9d6ec11ea5ae
+1	1266	1796021103673848954	CMakeFiles/editor_core.dir/src/UndoStack.cpp.o	1ed0e1b294f10035
+2	1327	1796021103674396307	CMakeFiles/editor_core.dir/src/Renderer.cpp.o	9c24569ffa65bd7b
+2	1390	1796021103674060062	CMakeFiles/editor_core.dir/src/Syntax.cpp.o	e9b68d968100dc18
+1	1543	1796021103672406554	CMakeFiles/editor_core.dir/src/Buffer.cpp.o	f1fa51279154359c
+2	1559	1796021103674614148	CMakeFiles/editor_core.dir/src/Editor.cpp.o	fd6df6d06989841b
+1559	1621	1796021105230581002	libeditor_core.a	5f86ec7be2578dd9
+1621	1722	1796021105292587918	ced	ef95ab07b6da2747
+5	1794	1796021103676407003	CMakeFiles/editor_tests.dir/tests/SyntaxTest.cpp.o	7c0565564be1bc62
+4	2032	1796021103675406891	CMakeFiles/editor_tests.dir/tests/BufferTest.cpp.o	7063b43f72f2668c
+409	2324	1796021104081086872	CMakeFiles/editor_tests.dir/tests/EditorTest.cpp.o	ac59087b8e035b97
+2324	2439	1796021106109679007	editor_tests	fb03c8f76c1da1d5
+2324	2439	1796021106109679007	editor_tests_e3b0c442_tests.cmake	fb03c8f76c1da1d5
+2324	2439	1796021106109679007	/home/krishnang/startup/code/main/build/editor_tests_e3b0c442_tests.cmake	fb03c8f76c1da1d5

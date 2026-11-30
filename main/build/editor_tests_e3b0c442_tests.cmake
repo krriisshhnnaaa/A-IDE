@@ -1,0 +1,91 @@
+add_test([=[BufferTest.LoadSaveRoundTrip]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=BufferTest.LoadSaveRoundTrip]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[BufferTest.LoadSaveRoundTrip]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/BufferTest.cpp:12]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[BufferTest.SearchForwardAndBackwardWithWrap]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=BufferTest.SearchForwardAndBackwardWithWrap]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[BufferTest.SearchForwardAndBackwardWithWrap]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/BufferTest.cpp:44]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[UndoStackTest.GroupedUndoAndRedo]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=UndoStackTest.GroupedUndoAndRedo]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[UndoStackTest.GroupedUndoAndRedo]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/BufferTest.cpp:70]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[SyntaxTest.LanguageDetection]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=SyntaxTest.LanguageDetection]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[SyntaxTest.LanguageDetection]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/SyntaxTest.cpp:8]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/SyntaxTest.cpp:16]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[SyntaxTest.OverlaysSearchMatches]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=SyntaxTest.OverlaysSearchMatches]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[SyntaxTest.OverlaysSearchMatches]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/SyntaxTest.cpp:50]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[InputDecoderTest.ParsesEscapeAndArrowSequences]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=InputDecoderTest.ParsesEscapeAndArrowSequences]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[InputDecoderTest.ParsesEscapeAndArrowSequences]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:42]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[EditorTest.InsertAutoIndentAndUndoRedo]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=EditorTest.InsertAutoIndentAndUndoRedo]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[EditorTest.InsertAutoIndentAndUndoRedo]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:56]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[EditorTest.MotionsYankDeletePasteAndSearch]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=EditorTest.MotionsYankDeletePasteAndSearch]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[EditorTest.MotionsYankDeletePasteAndSearch]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:83]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[EditorTest.DirtyQuitProtectionAndSaveQuit]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=EditorTest.DirtyQuitProtectionAndSaveQuit]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[EditorTest.DirtyQuitProtectionAndSaveQuit]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:108]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+set(editor_tests_TESTS [==[BufferTest.LoadSaveRoundTrip]==] [==[BufferTest.SearchForwardAndBackwardWithWrap]==] [==[UndoStackTest.GroupedUndoAndRedo]==] [==[SyntaxTest.LanguageDetection]==] [==[SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments]==] [==[SyntaxTest.OverlaysSearchMatches]==] [==[InputDecoderTest.ParsesEscapeAndArrowSequences]==] [==[EditorTest.InsertAutoIndentAndUndoRedo]==] [==[EditorTest.MotionsYankDeletePasteAndSearch]==] [==[EditorTest.DirtyQuitProtectionAndSaveQuit]==])

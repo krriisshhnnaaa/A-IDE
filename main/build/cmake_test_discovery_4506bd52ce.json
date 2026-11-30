@@ -1,0 +1,86 @@
+{
+  "tests": 10,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "BufferTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "LoadSaveRoundTrip",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/BufferTest.cpp",
+          "line": 12
+        },
+        {
+          "name": "SearchForwardAndBackwardWithWrap",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/BufferTest.cpp",
+          "line": 44
+        }
+      ]
+    },
+    {
+      "name": "UndoStackTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "GroupedUndoAndRedo",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/BufferTest.cpp",
+          "line": 70
+        }
+      ]
+    },
+    {
+      "name": "SyntaxTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "LanguageDetection",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/SyntaxTest.cpp",
+          "line": 8
+        },
+        {
+          "name": "HighlightsKeywordsTypesStringsNumbersAndComments",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/SyntaxTest.cpp",
+          "line": 16
+        },
+        {
+          "name": "OverlaysSearchMatches",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/SyntaxTest.cpp",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "name": "InputDecoderTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ParsesEscapeAndArrowSequences",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/EditorTest.cpp",
+          "line": 42
+        }
+      ]
+    },
+    {
+      "name": "EditorTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "InsertAutoIndentAndUndoRedo",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/EditorTest.cpp",
+          "line": 56
+        },
+        {
+          "name": "MotionsYankDeletePasteAndSearch",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/EditorTest.cpp",
+          "line": 83
+        },
+        {
+          "name": "DirtyQuitProtectionAndSaveQuit",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/EditorTest.cpp",
+          "line": 108
+        }
+      ]
+    }
+  ]
+}
