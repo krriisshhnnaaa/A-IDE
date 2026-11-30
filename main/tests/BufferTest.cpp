@@ -16,7 +16,6 @@ TEST(BufferTest, LoadSaveRoundTrip) {
 
     Buffer buf;
     std::string err;
-    // Non-existent file creates an empty named buffer.
     ASSERT_TRUE(buf.loadFromFile(path.string(), err));
     EXPECT_EQ(buf.lineCount(), 1);
     EXPECT_FALSE(buf.isDirty());
@@ -30,7 +29,7 @@ TEST(BufferTest, LoadSaveRoundTrip) {
     std::size_t bytes = 0;
     ASSERT_TRUE(buf.saveToFile(path.string(), bytes, err));
     EXPECT_FALSE(buf.isDirty());
-    EXPECT_EQ(bytes, 5u); // "hi\n!\n"
+    EXPECT_EQ(bytes, 5u);
 
     Buffer reloaded;
     ASSERT_TRUE(reloaded.loadFromFile(path.string(), err));
@@ -93,5 +92,5 @@ TEST(UndoStackTest, GroupedUndoAndRedo) {
     EXPECT_TRUE(buf.isDirty());
 }
 
-} // namespace
-} // namespace ced
+}
+}

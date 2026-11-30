@@ -30,7 +30,7 @@ std::filesystem::path findWorkspaceRoot() {
     return std::filesystem::current_path(ec);
 }
 
-} // namespace
+}
 
 int main(int argc, char* argv[]) {
     bool smokeTest = false;

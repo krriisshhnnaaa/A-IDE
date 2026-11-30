@@ -64,7 +64,6 @@ void highlightCppLine(std::string_view line, std::vector<TokenType>& out, bool& 
 
     std::size_t i = 0;
 
-    // Check for preprocessor directive on the first non-whitespace token if not inside a block comment.
     if (!inBlockComment) {
         std::size_t ws = 0;
         while (ws < n && (line[ws] == ' ' || line[ws] == '\t')) {
@@ -82,7 +81,6 @@ void highlightCppLine(std::string_view line, std::vector<TokenType>& out, bool& 
                       out.begin() + static_cast<std::ptrdiff_t>(dirEnd),
                       TokenType::Preprocessor);
 
-            // Highlight <header> in #include <...>
             const std::string_view directive = line.substr(ws, dirEnd - ws);
             if (directive.find("include") != std::string_view::npos) {
                 std::size_t p = dirEnd;
@@ -118,13 +116,11 @@ void highlightCppLine(std::string_view line, std::vector<TokenType>& out, bool& 
             continue;
         }
 
-        // Line comment //
         if (i + 1 < n && line[i] == '/' && line[i + 1] == '/') {
             std::fill(out.begin() + static_cast<std::ptrdiff_t>(i), out.end(), TokenType::Comment);
             break;
         }
 
-        // Block comment start /*
         if (i + 1 < n && line[i] == '/' && line[i + 1] == '*') {
             out[i] = TokenType::Comment;
             out[i + 1] = TokenType::Comment;
@@ -133,7 +129,6 @@ void highlightCppLine(std::string_view line, std::vector<TokenType>& out, bool& 
             continue;
         }
 
-        // String or char literal
         if (line[i] == '"' || line[i] == '\'') {
             const char quote = line[i];
             out[i] = TokenType::String;
@@ -154,7 +149,6 @@ void highlightCppLine(std::string_view line, std::vector<TokenType>& out, bool& 
             continue;
         }
 
-        // Numeric literal
         const bool prevWasIdent = (i > 0 && isIdentChar(line[i - 1]));
         if (!prevWasIdent && (isDigit(line[i]) || (line[i] == '.' && i + 1 < n && isDigit(line[i + 1])))) {
             const std::size_t start = i;
@@ -186,7 +180,6 @@ void highlightCppLine(std::string_view line, std::vector<TokenType>& out, bool& 
             continue;
         }
 
-        // Identifiers / Keywords / Types
         if (isIdentStart(line[i])) {
             const std::size_t start = i;
             ++i;
@@ -225,7 +218,7 @@ void overlaySearchMatches(std::string_view line, std::string_view query, std::ve
     }
 }
 
-} // namespace
+}
 
 Language SyntaxHighlighter::detectLanguage(std::string_view filePath) {
     if (filePath.empty()) {
@@ -272,4 +265,4 @@ std::vector<std::vector<TokenType>> SyntaxHighlighter::highlightLines(
     return result;
 }
 
-} // namespace ced
+}

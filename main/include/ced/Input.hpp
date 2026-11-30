@@ -30,13 +30,9 @@ struct KeyEvent {
     bool operator==(const KeyEvent&) const = default;
 };
 
-/**
- * Decodes raw byte streams (including multi-byte ANSI CSI/SS3 escape sequences)
- * into structured KeyEvent values.
- */
 class InputDecoder {
 public:
     static KeyEvent readKey(ITerminal& terminal);
 };
 
-} // namespace ced
+}

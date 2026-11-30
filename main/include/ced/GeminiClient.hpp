@@ -10,10 +10,6 @@ struct HttpResponse {
     std::string transportError;
 };
 
-/**
- * Abstraction for HTTP POST JSON transport (implemented via libcurl in production
- * and mocked in unit tests).
- */
 class IGeminiTransport {
 public:
     virtual ~IGeminiTransport() = default;
@@ -32,4 +28,4 @@ public:
                           const std::string& jsonBody) override;
 };
 
-} // namespace ced
+}

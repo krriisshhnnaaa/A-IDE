@@ -41,7 +41,7 @@ std::string stripMarkdownCodeFences(std::string_view text) {
     return std::string(trimmed.substr(start, end - start));
 }
 
-} // namespace
+}
 
 ParsedArtifacts OutputParser::parseGeminiResponse(std::string_view rawResponseJson) {
     ParsedArtifacts result;
@@ -104,7 +104,6 @@ ParsedArtifacts OutputParser::parseGeminiResponse(std::string_view rawResponseJs
         return result;
     }
 
-    // Support direct keys ("file.info", ...), nested {"artifacts": {...}}, or {"file1": ...}.
     const nlohmann::json* container = &payload;
     if (payload.contains("artifacts") && payload["artifacts"].is_object()) {
         container = &payload["artifacts"];
@@ -134,4 +133,4 @@ ParsedArtifacts OutputParser::parseGeminiResponse(std::string_view rawResponseJs
     return result;
 }
 
-} // namespace ced
+}

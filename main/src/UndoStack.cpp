@@ -50,7 +50,7 @@ void applyInverse(Buffer& buffer, const EditOp& op) {
         op);
 }
 
-} // namespace
+}
 
 std::uint64_t UndoStack::beginGroup() {
     currentGroupId_ = ++nextGroupId_;
@@ -114,4 +114,4 @@ void UndoStack::clear() {
     currentGroupId_ = 1;
 }
 
-} // namespace ced
+}

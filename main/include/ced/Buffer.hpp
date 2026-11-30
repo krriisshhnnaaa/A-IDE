@@ -15,9 +15,6 @@ struct Position {
     bool operator==(const Position&) const = default;
 };
 
-/**
- * Line-oriented text buffer with file I/O, search, and low-level mutations.
- */
 class Buffer {
 public:
     Buffer();
@@ -53,4 +50,4 @@ private:
     bool dirty_ = false;
 };
 
-} // namespace ced
+}

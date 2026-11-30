@@ -14,7 +14,7 @@
         {
           "name": "SearchForwardAndBackwardWithWrap",
           "file": "\/home\/krishnang\/startup\/code\/main\/tests\/BufferTest.cpp",
-          "line": 44
+          "line": 43
         }
       ]
     },
@@ -25,7 +25,7 @@
         {
           "name": "GroupedUndoAndRedo",
           "file": "\/home\/krishnang\/startup\/code\/main\/tests\/BufferTest.cpp",
-          "line": 70
+          "line": 69
         }
       ]
     },
@@ -46,7 +46,7 @@
         {
           "name": "OverlaysSearchMatches",
           "file": "\/home\/krishnang\/startup\/code\/main\/tests\/SyntaxTest.cpp",
-          "line": 50
+          "line": 46
         }
       ]
     },
@@ -73,17 +73,17 @@
         {
           "name": "MotionsYankDeletePasteAndSearch",
           "file": "\/home\/krishnang\/startup\/code\/main\/tests\/EditorTest.cpp",
-          "line": 83
+          "line": 81
         },
         {
           "name": "DirtyQuitProtectionAndSaveQuit",
           "file": "\/home\/krishnang\/startup\/code\/main\/tests\/EditorTest.cpp",
-          "line": 108
+          "line": 103
         },
         {
           "name": "GenCommandInvokesHandlerAndReportsErrors",
           "file": "\/home\/krishnang\/startup\/code\/main\/tests\/EditorTest.cpp",
-          "line": 139
+          "line": 132
         }
       ]
     },
@@ -131,7 +131,7 @@
         {
           "name": "CleansUpTempJsonOnApiFailure",
           "file": "\/home\/krishnang\/startup\/code\/main\/tests\/ContextGenTest.cpp",
-          "line": 188
+          "line": 185
         }
       ]
     }

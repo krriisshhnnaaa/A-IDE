@@ -45,7 +45,7 @@ std::string_view modeLabel(EditorMode mode) {
     return "NORMAL";
 }
 
-} // namespace
+}
 
 std::string Renderer::render(const Editor& editor, TerminalSize size) {
     const int totalRows = std::max(3, size.rows);
@@ -63,7 +63,6 @@ std::string Renderer::render(const Editor& editor, TerminalSize size) {
     std::string out;
     out.reserve(static_cast<std::size_t>(totalRows * totalCols * 2));
 
-    // Hide cursor and move to top-left.
     out += "\x1b[?25l\x1b[H";
 
     for (int screenRow = 0; screenRow < textRows; ++screenRow) {
@@ -136,7 +135,6 @@ std::string Renderer::render(const Editor& editor, TerminalSize size) {
         out += "\x1b[K\r\n";
     }
 
-    // Status bar (inverted video).
     const std::string fileName = buf.filePath().empty() ? "[No Name]" : buf.filePath();
     const std::string leftStatus = std::string(" ") + std::string(modeLabel(editor.mode())) +
                                    " | " + fileName + (buf.isDirty() ? " [+]" : "");
@@ -166,7 +164,6 @@ std::string Renderer::render(const Editor& editor, TerminalSize size) {
     out += statusLine;
     out += "\x1b[0m\x1b[K\r\n";
 
-    // Command / Search / Status message row.
     if (editor.mode() == EditorMode::Command) {
         std::string prompt = ":" + editor.commandInput();
         if (static_cast<int>(prompt.size()) > totalCols) {
@@ -194,7 +191,6 @@ std::string Renderer::render(const Editor& editor, TerminalSize size) {
     }
     out += "\x1b[K";
 
-    // Cursor shape & position.
     if (editor.mode() == EditorMode::Insert) {
         out += "\x1b[6 q";
     } else {
@@ -220,4 +216,4 @@ std::string Renderer::render(const Editor& editor, TerminalSize size) {
     return out;
 }
 
-} // namespace ced
+}

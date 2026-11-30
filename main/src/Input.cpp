@@ -84,7 +84,7 @@ KeyEvent parseEscapeSequence(ITerminal& terminal) {
     return {KeyCode::Escape, 0};
 }
 
-} // namespace
+}
 
 KeyEvent InputDecoder::readKey(ITerminal& terminal) {
     auto first = terminal.readByte(-1);
@@ -114,4 +114,4 @@ KeyEvent InputDecoder::readKey(ITerminal& terminal) {
     return {KeyCode::None, 0};
 }
 
-} // namespace ced
+}

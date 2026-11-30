@@ -11,10 +11,6 @@ struct ApiConfig {
     std::string baseUrl = "https://generativelanguage.googleapis.com/v1beta/models";
 };
 
-/**
- * Loads and persists API configuration (.env / environment variables)
- * without hardcoding credentials in source code.
- */
 class ConfigManager {
 public:
     static ApiConfig load(const std::filesystem::path& workspaceRoot);
@@ -24,4 +20,4 @@ public:
     static std::string buildRequestUrl(const ApiConfig& config);
 };
 
-} // namespace ced
+}

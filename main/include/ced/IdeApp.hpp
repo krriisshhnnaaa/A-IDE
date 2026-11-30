@@ -16,11 +16,6 @@
 
 namespace ced {
 
-/**
- * Dear ImGui IDE application integrating ImGuiColorTextEdit, workspace file
- * selection, :gen / Context Generation workflow, prompt/instruction viewer,
- * output viewer, API key config, and error handling.
- */
 class IdeApp {
 public:
     explicit IdeApp(std::filesystem::path workspaceRoot,
@@ -93,4 +88,4 @@ private:
     std::thread workerThread_;
 };
 
-} // namespace ced
+}

@@ -26,21 +26,17 @@ TEST(SyntaxTest, HighlightsKeywordsTypesStringsNumbersAndComments) {
     const auto tokens = SyntaxHighlighter::highlightLines(lines, Language::Cpp);
     ASSERT_EQ(tokens.size(), lines.size());
 
-    // #include
     EXPECT_EQ(tokens[0][0], TokenType::Preprocessor);
     EXPECT_EQ(tokens[0][10], TokenType::String);
 
-    // int main()
     EXPECT_EQ(tokens[1][0], TokenType::Type);
     EXPECT_EQ(tokens[1][4], TokenType::Normal);
 
-    // const char* msg = "hi"; // note
     EXPECT_EQ(tokens[2][4], TokenType::Keyword);
     EXPECT_EQ(tokens[2][10], TokenType::Type);
     EXPECT_EQ(tokens[2][23], TokenType::String);
     EXPECT_EQ(tokens[2][29], TokenType::Comment);
 
-    // Multi-line block comment spans lines 3 and 4, followed by keyword + number
     EXPECT_EQ(tokens[3][4], TokenType::Comment);
     EXPECT_EQ(tokens[4][7], TokenType::Comment);
     EXPECT_EQ(tokens[4][15], TokenType::Keyword);
@@ -56,5 +52,5 @@ TEST(SyntaxTest, OverlaysSearchMatches) {
     EXPECT_EQ(tokens[0][12], TokenType::SearchMatch);
 }
 
-} // namespace
-} // namespace ced
+}
+}

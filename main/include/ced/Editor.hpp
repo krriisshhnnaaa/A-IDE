@@ -20,10 +20,6 @@ enum class EditorMode {
     Search
 };
 
-/**
- * Core modal editor state machine (Normal, Insert, Command, Search).
- * Decoupled from POSIX I/O so every keystroke and state transition is unit-testable.
- */
 class Editor {
 public:
     using GenHandler = std::function<std::pair<bool, std::string>(const std::string& filePath)>;
@@ -110,4 +106,4 @@ private:
     GenHandler genHandler_;
 };
 
-} // namespace ced
+}

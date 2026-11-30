@@ -6,10 +6,6 @@
 
 namespace ced {
 
-/**
- * RAII wrapper around raw POSIX terminal mode, alternate screen buffer,
- * and SIGWINCH resize notifications.
- */
 class PosixTerminal final : public ITerminal {
 public:
     PosixTerminal();
@@ -33,4 +29,4 @@ private:
     TerminalSize cachedSize_{};
 };
 
-} // namespace ced
+}

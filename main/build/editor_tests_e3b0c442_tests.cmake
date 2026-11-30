@@ -11,7 +11,7 @@ add_test([=[BufferTest.SearchForwardAndBackwardWithWrap]=]  /home/krishnang/star
 set_tests_properties([=[BufferTest.SearchForwardAndBackwardWithWrap]=]
   PROPERTIES
     
-    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/BufferTest.cpp:44]==]
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/BufferTest.cpp:43]==]
     WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
@@ -20,7 +20,7 @@ add_test([=[UndoStackTest.GroupedUndoAndRedo]=]  /home/krishnang/startup/code/ma
 set_tests_properties([=[UndoStackTest.GroupedUndoAndRedo]=]
   PROPERTIES
     
-    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/BufferTest.cpp:70]==]
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/BufferTest.cpp:69]==]
     WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
@@ -47,7 +47,7 @@ add_test([=[SyntaxTest.OverlaysSearchMatches]=]  /home/krishnang/startup/code/ma
 set_tests_properties([=[SyntaxTest.OverlaysSearchMatches]=]
   PROPERTIES
     
-    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/SyntaxTest.cpp:50]==]
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/SyntaxTest.cpp:46]==]
     WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
@@ -74,7 +74,7 @@ add_test([=[EditorTest.MotionsYankDeletePasteAndSearch]=]  /home/krishnang/start
 set_tests_properties([=[EditorTest.MotionsYankDeletePasteAndSearch]=]
   PROPERTIES
     
-    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:83]==]
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:81]==]
     WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
@@ -83,7 +83,7 @@ add_test([=[EditorTest.DirtyQuitProtectionAndSaveQuit]=]  /home/krishnang/startu
 set_tests_properties([=[EditorTest.DirtyQuitProtectionAndSaveQuit]=]
   PROPERTIES
     
-    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:108]==]
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:103]==]
     WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
@@ -92,7 +92,7 @@ add_test([=[EditorTest.GenCommandInvokesHandlerAndReportsErrors]=]  /home/krishn
 set_tests_properties([=[EditorTest.GenCommandInvokesHandlerAndReportsErrors]=]
   PROPERTIES
     
-    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:139]==]
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/EditorTest.cpp:132]==]
     WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
@@ -146,7 +146,7 @@ add_test([=[ContextGeneratorTest.CleansUpTempJsonOnApiFailure]=]  /home/krishnan
 set_tests_properties([=[ContextGeneratorTest.CleansUpTempJsonOnApiFailure]=]
   PROPERTIES
     
-    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:188]==]
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:185]==]
     WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     

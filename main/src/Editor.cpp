@@ -29,7 +29,7 @@ std::string trimWhitespace(std::string_view sv) {
     return std::string(sv.substr(start, end - start));
 }
 
-} // namespace
+}
 
 Editor::Editor() {
     setStatus("HELP: i=insert | Esc=normal | /=search | :w=save | :q=quit");
@@ -74,7 +74,7 @@ int Editor::gutterWidth() const {
         lines /= 10;
         ++digits;
     }
-    return std::max(3, digits) + 2; // space + digits + space
+    return std::max(3, digits) + 2;
 }
 
 void Editor::handleKey(KeyEvent event, TerminalSize viewSize) {
@@ -230,7 +230,6 @@ void Editor::handleNormalKey(KeyEvent event, TerminalSize viewSize) {
 
     const char ch = event.ch;
 
-    // Numeric count prefix (0 is line-start when no count has started yet).
     if (ch >= '1' && ch <= '9') {
         countPrefix_ = std::min(100000, countPrefix_ * 10 + (ch - '0'));
         return;
@@ -240,7 +239,6 @@ void Editor::handleNormalKey(KeyEvent event, TerminalSize viewSize) {
         return;
     }
 
-    // Two-key operator completions: dd, yy, gg.
     if (pendingOp_ != '\0') {
         const char op = pendingOp_;
         pendingOp_ = '\0';
@@ -762,7 +760,6 @@ void Editor::moveWordForward(int count) {
                 c = std::max(0, curLen - 1);
                 break;
             }
-            // Empty line counts as a stop in Vim-like w motion.
             if (buffer_.lineLength(r) == 0) {
                 c = 0;
                 break;
@@ -978,7 +975,6 @@ void Editor::executeCommand(const std::string& rawCmd) {
         return;
     }
 
-    // :<number> jumps to line.
     if (std::all_of(cmd.begin(), cmd.end(), [](unsigned char c) { return std::isdigit(c) != 0; })) {
         int target = 1;
         try {
@@ -1099,4 +1095,4 @@ void Editor::performSearch(bool forward) {
     }
 }
 
-} // namespace ced
+}

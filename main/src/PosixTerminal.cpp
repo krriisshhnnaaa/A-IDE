@@ -13,7 +13,7 @@ namespace {
 
 volatile sig_atomic_t g_resizePending = 0;
 
-void handleSigwinch(int /*sig*/) {
+void handleSigwinch(int) {
     g_resizePending = 1;
 }
 
@@ -31,7 +31,7 @@ void writeAll(int fd, std::string_view data) {
     }
 }
 
-} // namespace
+}
 
 PosixTerminal::PosixTerminal() {
     enterRawMode();
@@ -66,7 +66,6 @@ void PosixTerminal::enterRawMode() {
     }
 
     rawActive_ = true;
-    // Switch to alternate screen buffer.
     writeAll(STDOUT_FILENO, "\x1b[?1049h");
 }
 
@@ -74,7 +73,6 @@ void PosixTerminal::restoreMode() noexcept {
     if (!rawActive_) {
         return;
     }
-    // Reset cursor style to default, show cursor, leave alternate screen.
     writeAll(STDOUT_FILENO, "\x1b[0 q\x1b[?25h\x1b[?1049l");
     ::tcsetattr(STDIN_FILENO, TCSAFLUSH, &origTermios_);
     rawActive_ = false;
@@ -123,4 +121,4 @@ bool PosixTerminal::pollResize() {
     return false;
 }
 
-} // namespace ced
+}

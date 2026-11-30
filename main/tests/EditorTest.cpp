@@ -18,7 +18,7 @@ public:
     explicit FakeTerminal(std::initializer_list<uint8_t> bytes) : bytes_(bytes) {}
 
     TerminalSize size() const override { return kView; }
-    std::optional<uint8_t> readByte(int /*timeoutMs*/) override {
+    std::optional<uint8_t> readByte(int) override {
         if (bytes_.empty()) {
             return std::nullopt;
         }
@@ -26,7 +26,7 @@ public:
         bytes_.pop_front();
         return b;
     }
-    void writeFrame(std::string_view /*frame*/) override {}
+    void writeFrame(std::string_view) override {}
     bool pollResize() override { return false; }
 
 private:
@@ -68,13 +68,11 @@ TEST(EditorTest, InsertAutoIndentAndUndoRedo) {
     EXPECT_EQ(ed.buffer().line(0), "  int x = 1;");
     EXPECT_EQ(ed.buffer().line(1), "  return x;");
 
-    // One 'u' undoes the entire insert session.
     ed.handleKey({KeyCode::Char, 'u'}, kView);
     EXPECT_EQ(ed.buffer().lineCount(), 1);
     EXPECT_EQ(ed.buffer().line(0), "");
     EXPECT_FALSE(ed.buffer().isDirty());
 
-    // Ctrl+R restores it.
     ed.handleKey({KeyCode::Ctrl, 'r'}, kView);
     EXPECT_EQ(ed.buffer().lineCount(), 2);
     EXPECT_EQ(ed.buffer().line(1), "  return x;");
@@ -90,16 +88,13 @@ TEST(EditorTest, MotionsYankDeletePasteAndSearch) {
     sendText(ed, "third line");
     ed.handleKey({KeyCode::Escape, 0}, kView);
 
-    // gg jumps to top, yy yanks, G jumps to bottom, p pastes.
     sendText(ed, "ggyyGp");
     ASSERT_EQ(ed.buffer().lineCount(), 4);
     EXPECT_EQ(ed.buffer().line(3), "first line");
 
-    // dd deletes current line.
     sendText(ed, "dd");
     ASSERT_EQ(ed.buffer().lineCount(), 3);
 
-    // Search forward with /target<Enter>.
     sendText(ed, "gg/target");
     ed.handleKey({KeyCode::Enter, 0}, kView);
     EXPECT_EQ(ed.cursor(), (Position{1, 7}));
@@ -117,13 +112,11 @@ TEST(EditorTest, DirtyQuitProtectionAndSaveQuit) {
     sendText(ed, "int a = 5;");
     ed.handleKey({KeyCode::Escape, 0}, kView);
 
-    // :q should refuse when buffer is dirty.
     sendText(ed, ":q");
     ed.handleKey({KeyCode::Enter, 0}, kView);
     EXPECT_FALSE(ed.shouldQuit());
     EXPECT_TRUE(ed.statusIsError());
 
-    // :wq should save and quit.
     sendText(ed, ":wq");
     ed.handleKey({KeyCode::Enter, 0}, kView);
     EXPECT_TRUE(ed.shouldQuit());
@@ -141,7 +134,6 @@ TEST(EditorTest, GenCommandInvokesHandlerAndReportsErrors) {
     std::filesystem::remove(path);
 
     Editor ed;
-    // :gen without file name should fail cleanly.
     sendText(ed, ":gen");
     ed.handleKey({KeyCode::Enter, 0}, kView);
     EXPECT_TRUE(ed.statusIsError());
@@ -167,5 +159,5 @@ TEST(EditorTest, GenCommandInvokesHandlerAndReportsErrors) {
     std::filesystem::remove(path);
 }
 
-} // namespace
-} // namespace ced
+}
+}

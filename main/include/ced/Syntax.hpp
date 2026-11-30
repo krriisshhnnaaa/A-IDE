@@ -22,9 +22,6 @@ enum class TokenType {
     SearchMatch
 };
 
-/**
- * Lightweight stateful syntax highlighter for C/C++ with search-match overlay.
- */
 class SyntaxHighlighter {
 public:
     static Language detectLanguage(std::string_view filePath);
@@ -36,4 +33,4 @@ public:
         std::string_view searchQuery = {});
 };
 
-} // namespace ced
+}

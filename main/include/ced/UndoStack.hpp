@@ -65,9 +65,6 @@ struct UndoRecord {
     bool wasDirtyBefore = false;
 };
 
-/**
- * Multi-level grouped undo/redo stack operating on Buffer mutations.
- */
 class UndoStack {
 public:
     std::uint64_t beginGroup();
@@ -89,4 +86,4 @@ private:
     std::uint64_t currentGroupId_ = 1;
 };
 
-} // namespace ced
+}

@@ -45,7 +45,7 @@ bool shouldSkipEntry(const std::filesystem::path& p) {
     return name == ".git" || name == "build" || name == "temp.json";
 }
 
-} // namespace
+}
 
 IdeApp::IdeApp(std::filesystem::path workspaceRoot,
                std::optional<std::filesystem::path> initialFile)
@@ -665,4 +665,4 @@ void IdeApp::setError(const std::string& err) {
     pushLog("ERROR: " + err);
 }
 
-} // namespace ced
+}

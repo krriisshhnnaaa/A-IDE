@@ -11,10 +11,6 @@ struct TerminalSize {
     int cols = 80;
 };
 
-/**
- * Abstract terminal interface so InputDecoder and the main loop can be
- * decoupled from POSIX file descriptors and tested deterministically.
- */
 class ITerminal {
 public:
     virtual ~ITerminal() = default;
@@ -25,4 +21,4 @@ public:
     virtual bool pollResize() = 0;
 };
 
-} // namespace ced
+}

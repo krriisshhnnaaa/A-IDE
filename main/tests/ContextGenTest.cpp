@@ -156,10 +156,8 @@ TEST(ContextGeneratorTest, ExecutesJqSendsBundleSavesEnggAndDeletesTempJson) {
     const GenerationResult res = ContextGenerator::generate(dir.path(), srcFile, cfg, transport);
     ASSERT_TRUE(res.ok) << res.errorMessage;
 
-    // 1. temp.json must be deleted after execution.
     EXPECT_FALSE(std::filesystem::exists(dir.path() / "temp.json"));
 
-    // 2. Request URL, x-goog-api-key, and minimal {contents:[{parts:[{text}]}]} payload.
     EXPECT_EQ(transport.lastUrl,
               "https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent");
     EXPECT_EQ(transport.lastApiKey, "unit-test-key");
@@ -176,7 +174,6 @@ TEST(ContextGeneratorTest, ExecutesJqSendsBundleSavesEnggAndDeletesTempJson) {
     EXPECT_NE(sentText.find("instructions.json"), std::string::npos);
     EXPECT_NE(sentText.find("barebones.json"), std::string::npos);
 
-    // 3. engg/responses.json and all four artifact files must exist.
     EXPECT_TRUE(std::filesystem::exists(dir.path() / "engg" / "responses.json"));
     for (const auto name : OutputParser::kArtifactNames) {
         const auto p = dir.path() / "engg" / name;
@@ -205,5 +202,5 @@ TEST(ContextGeneratorTest, CleansUpTempJsonOnApiFailure) {
     EXPECT_TRUE(std::filesystem::exists(dir.path() / "engg" / "responses.json"));
 }
 
-} // namespace
-} // namespace ced
+}
+}

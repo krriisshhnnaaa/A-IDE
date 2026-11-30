@@ -131,7 +131,7 @@ bool runJqToTempJson(const std::filesystem::path& targetFile,
     return true;
 }
 
-} // namespace
+}
 
 GenerationResult ContextGenerator::generate(
     const std::filesystem::path& workspaceRoot,
@@ -167,7 +167,6 @@ GenerationResult ContextGenerator::generate(
         return result;
     }
 
-    // Validate instructions.json and barebones.json are valid JSON.
     nlohmann::json instructionsJson;
     nlohmann::json barebonesJson;
     try {
@@ -278,4 +277,4 @@ GenerationResult ContextGenerator::generate(
     return result;
 }
 
-} // namespace ced
+}

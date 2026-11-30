@@ -17,7 +17,7 @@ std::size_t writeBodyCallback(char* ptr, std::size_t size, std::size_t nmemb, vo
     return total;
 }
 
-} // namespace
+}
 
 CurlGeminiTransport::CurlGeminiTransport() {
     std::call_once(g_curlInitOnce, []() {
@@ -66,4 +66,4 @@ HttpResponse CurlGeminiTransport::postJson(const std::string& url,
     return resp;
 }
 
-} // namespace ced
+}

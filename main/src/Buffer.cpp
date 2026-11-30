@@ -237,4 +237,4 @@ std::optional<Position> Buffer::findPrev(std::string_view query, Position from, 
     return std::nullopt;
 }
 
-} // namespace ced
+}

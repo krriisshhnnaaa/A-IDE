@@ -52,7 +52,7 @@ void parseAgyInfoFallback(const std::filesystem::path& agyInfoPath, ApiConfig& c
     }
 }
 
-} // namespace
+}
 
 ApiConfig ConfigManager::load(const std::filesystem::path& workspaceRoot) {
     ApiConfig cfg;
@@ -139,4 +139,4 @@ std::string ConfigManager::buildRequestUrl(const ApiConfig& config) {
     return base + "/" + config.endpoint + ":generateContent";
 }
 
-} // namespace ced
+}
