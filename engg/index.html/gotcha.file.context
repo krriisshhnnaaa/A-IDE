@@ -1,0 +1,12 @@
+{
+  "assumptions": "Assumes that the scripts in the 'Interactive-Elements' directory are loaded and define specific global initialization functions (e.g., initTerminal).",
+  "comments": "The comment at Line 27 ('outside #root so React mount preserves it') indicates that the '#mobile-work-only' div is intentionally placed to avoid being overwritten if the '#root' element is later managed by a React instance.",
+  "deprecated_markers": "None",
+  "invariants": "The mobile audio logic depends on the media query '(max-width: 767px)'. If the CSS breakpoints change, this script may fall out of sync.",
+  "todos": "None explicitly marked, but the '#mobile-work-only' section is labeled as 'Work in progress'.",
+  "warnings": [
+    "The mobile audio script attaches global event listeners to 'window' for 'touchend', 'click', and 'keydown' to bypass autoplay restrictions. These are removed only after successful playback.",
+    "The 'scroll-smooth' class on the html tag affects all anchor navigation behavior.",
+    "The terminal input field uses specific attributes (autocorrect='off', etc.) to prevent mobile OS interference."
+  ]
+}

@@ -1,29 +1,11 @@
 {
-  "error_handling": "Uses a top-level try-catch block in main to catch std::exception and log to std::cerr. findWorkspaceRoot uses std::error_code to handle filesystem errors gracefully.",
-  "exported_classes": "None",
-  "exported_functions": "int main(int argc, char* argv[])",
+  "error_handling": "Methods return bool or empty objects to indicate failure or absence of data. The save() function uses an explicit std::string& errorOut parameter to return error messages for file I/O failures. Internal file parsing in parseAgyInfoFallback and load() silently ignores missing files or malformed lines.",
+  "exported_classes": "ConfigManager",
+  "exported_functions": "ConfigManager::load, ConfigManager::save, ConfigManager::buildRequestUrl",
   "language": "C++",
-  "libraries": [
-    "filesystem",
-    "iostream",
-    "stdexcept",
-    "ced/ConfigManager.hpp",
-    "ced/ContextGenerator.hpp",
-    "ced/Editor.hpp",
-    "ced/GeminiClient.hpp",
-    "ced/Input.hpp",
-    "ced/PosixTerminal.hpp",
-    "ced/Renderer.hpp"
-  ],
-  "naming_style": "Namespaces and classes use PascalCase (ced, PosixTerminal). Functions and variables use camelCase (findWorkspaceRoot, workspaceRoot). Constants/Enums use PascalCase or mixed (KeyCode::None).",
-  "pointers": [
-    "main (line 33): Application entry and event loop.",
-    "findWorkspaceRoot (line 15): Internal helper for identifying project root.",
-    "editor.setGenHandler (line 39): Configuration and AI context generation setup."
-  ],
-  "role": "Entry point for the 'ced' editor application. Orchestrates terminal initialization, the editor loop, input handling, rendering, and AI context generation integration.",
-  "signatures": [
-    "int main(int argc, char* argv[])",
-    "static std::filesystem::path findWorkspaceRoot()"
-  ]
+  "libraries": "algorithm, cctype, cstdlib, fstream, sstream, filesystem",
+  "naming_style": "PascalCase for classes, camelCase for methods and variables, snake_case for namespaces.",
+  "pointers": "parseAgyInfoFallback (Line 34), ConfigManager::load (Line 57), ConfigManager::save (Line 98), ConfigManager::buildRequestUrl (Line 120)",
+  "role": "Manages the retrieval, persistence, and formatting of API configuration settings (specifically for Gemini/AGY services) from environment variables, .env files, and legacy info files.",
+  "signatures": "ApiConfig ConfigManager::load(const std::filesystem::path& workspaceRoot); bool ConfigManager::save(const std::filesystem::path& workspaceRoot, const ApiConfig& config, std::string& errorOut); std::string ConfigManager::buildRequestUrl(const ApiConfig& config);"
 }

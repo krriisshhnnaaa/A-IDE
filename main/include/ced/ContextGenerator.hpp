@@ -14,6 +14,7 @@ struct GenerationResult {
     bool ok = false;
     std::string errorMessage;
     std::filesystem::path responsesPath;
+    std::filesystem::path artifactDir;
     std::map<std::string, std::string> artifacts;
     std::vector<std::string> logs;
 };

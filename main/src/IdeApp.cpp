@@ -336,8 +336,11 @@ void IdeApp::renderOutputPane(float width, float height) {
             if (ImGui::BeginTabItem(title.c_str())) {
                 const auto it = outputFiles_.find(title);
                 if (it == outputFiles_.end() || it->second.empty()) {
-                    ImGui::TextWrapped("No %s generated yet. Click 'Generate Context (:gen)' to create it.",
-                                       title.c_str());
+                    const std::string targetHint = currentFile_.empty()
+                        ? "engg/<file>/"
+                        : "engg/" + currentFile_.filename().string() + "/";
+                    ImGui::TextWrapped("No %s generated in %s yet. Click 'Generate Context (:gen)' to create it.",
+                                       title.c_str(), targetHint.c_str());
                 } else {
                     ImGui::BeginChild(("Scroll_" + title).c_str(), ImVec2(0.0f, 0.0f), false,
                                       ImGuiWindowFlags_HorizontalScrollbar);
@@ -481,6 +484,7 @@ bool IdeApp::openFile(const std::filesystem::path& path) {
     textEditor_.SetText(content);
     isDirty_ = false;
     std::snprintf(openPathBuf_, sizeof(openPathBuf_), "%s", path.string().c_str());
+    loadExistingOutputs();
     statusText_ = "Opened " + path.string();
     pushLog(statusText_);
     return true;
@@ -503,6 +507,7 @@ bool IdeApp::saveFileAs(const std::filesystem::path& path) {
     currentFile_ = path;
     configureLanguageForPath(path);
     isDirty_ = false;
+    loadExistingOutputs();
     statusText_ = "Saved " + path.string();
     pushLog(statusText_);
     return true;
@@ -513,6 +518,7 @@ void IdeApp::newBuffer() {
     textEditor_.SetLanguageDefinition(TextEditor::LanguageDefinition::CPlusPlus());
     textEditor_.SetText("");
     isDirty_ = false;
+    loadExistingOutputs();
     statusText_ = "New untitled buffer";
 }
 
@@ -549,19 +555,29 @@ void IdeApp::loadPrompts() {
 }
 
 void IdeApp::loadExistingOutputs() {
+    for (const auto name : OutputParser::kArtifactNames) {
+        outputFiles_.erase(std::string(name));
+    }
+
     const auto enggDir = workspaceRoot_ / "engg";
     std::error_code ec;
     if (!std::filesystem::exists(enggDir, ec)) {
         return;
     }
 
-    for (const auto name : OutputParser::kArtifactNames) {
-        const auto p = enggDir / name;
-        if (std::filesystem::exists(p, ec)) {
-            std::string err;
-            outputFiles_[std::string(name)] = readWholeFile(p, err);
+    if (!currentFile_.empty()) {
+        const auto fileOutputDir = enggDir / currentFile_.filename();
+        if (std::filesystem::exists(fileOutputDir, ec)) {
+            for (const auto name : OutputParser::kArtifactNames) {
+                const auto p = fileOutputDir / name;
+                if (std::filesystem::exists(p, ec)) {
+                    std::string err;
+                    outputFiles_[std::string(name)] = readWholeFile(p, err);
+                }
+            }
         }
     }
+
     const auto respPath = enggDir / "responses.json";
     if (std::filesystem::exists(respPath, ec)) {
         std::string err;
@@ -644,12 +660,17 @@ void IdeApp::pollBackgroundGeneration() {
     }
 
     loadExistingOutputs();
-    for (const auto& [name, content] : finished->artifacts) {
-        outputFiles_[name] = content;
+    if (finished->ok && (currentFile_.empty() || finished->artifactDir.filename() == currentFile_.filename())) {
+        for (const auto& [name, content] : finished->artifacts) {
+            outputFiles_[name] = content;
+        }
     }
 
     if (finished->ok) {
-        statusText_ = "Context generated successfully in engg/";
+        const std::string dirLabel = finished->artifactDir.empty()
+            ? "engg/"
+            : "engg/" + finished->artifactDir.filename().string() + "/";
+        statusText_ = "Context generated successfully in " + dirLabel;
     } else {
         setError(finished->errorMessage);
         statusText_ = "Context generation failed.";

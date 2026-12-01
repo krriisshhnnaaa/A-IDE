@@ -1,18 +1,8 @@
 {
-  "assumptions": [
-    "The workspace root is marked by the presence of both 'instructions.json' and 'barebones.json'.",
-    "The workspace root is located no more than 6 levels above the current working directory.",
-    "argv[1], if present, is a valid file path."
-  ],
-  "comments": "No significant implementation-detail comments; logic is expressed via code.",
-  "deprecated_markers": "None",
-  "invariants": [
-    "The editor loop continues until editor.shouldQuit() returns true.",
-    "Terminal size is polled both before rendering and before input handling to ensure layout consistency."
-  ],
-  "todos": "None",
-  "warnings": [
-    "The genHandler lambda captures 'workspaceRoot' by value. If the root detection logic changes, ensure the lambda still points to the correct location.",
-    "findWorkspaceRoot defaults to the current path if markers are not found within 6 levels, which may cause ConfigManager to fail."
-  ]
+  "assumptions": "Assumes the baseUrl is provided without the trailing suffix; assumes .env files use '=' as a separator; assumes character encoding allows for std::isspace checks.",
+  "comments": "No significant implementation-level comments found; logic relies on direct string manipulation.",
+  "deprecated_markers": "The use of agy.info and the key 'API_KEY' (without GEMINI_ prefix) or 'use endpoint' appear to be legacy/fallback mechanisms.",
+  "invariants": "buildRequestUrl always appends ':generateContent' to the constructed URL.",
+  "todos": "none",
+  "warnings": "ConfigManager::save truncates the .env file entirely upon writing; ConfigManager::load allows .env file values to overwrite environment variables if they are present in the file; stripQuotes only handles single or double quotes if they appear as both first and last characters."
 }

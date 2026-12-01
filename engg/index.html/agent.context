@@ -1,0 +1,11 @@
+{
+  "change_boundaries": "UI layout and copy changes can be made within the <main> tags independently. However, changing the IDs of containers (e.g., #terminal-widget) or the function names in the DOMContentLoaded listener will break external script integrations.",
+  "commit_context": "This file is the core of the web presence; changes here typically relate to site-wide navigation, SEO metadata, or high-level component orchestration.",
+  "commit_message_conventions": "Unknown (not evident from source).",
+  "modification_guidance": "When adding new interactive sections, follow the pattern of creating a container with a unique ID and initializing it via a script in 'Interactive-Elements' within the DOMContentLoaded block. Ensure Tailwind utility classes are used for styling to maintain consistency with 'dist/output.css'.",
+  "potentially_breaking_changes": [
+    "Moving the '#mobile-work-only' div inside '#root' (may break future React hydration).",
+    "Removing or renaming IDs used by the initialization scripts.",
+    "Changing the order of CSS imports, which may affect Tailwind's cascade/preflight styles."
+  ]
+}

@@ -175,10 +175,14 @@ TEST(ContextGeneratorTest, ExecutesJqSendsBundleSavesEnggAndDeletesTempJson) {
     EXPECT_NE(sentText.find("barebones.json"), std::string::npos);
 
     EXPECT_TRUE(std::filesystem::exists(dir.path() / "engg" / "responses.json"));
+    const auto fileOutputDir = dir.path() / "engg" / "sample.cpp";
+    EXPECT_EQ(res.artifactDir, fileOutputDir);
+    EXPECT_TRUE(std::filesystem::is_directory(fileOutputDir));
     for (const auto name : OutputParser::kArtifactNames) {
-        const auto p = dir.path() / "engg" / name;
+        const auto p = fileOutputDir / name;
         EXPECT_TRUE(std::filesystem::exists(p)) << p.string();
         EXPECT_FALSE(readText(p).empty());
+        EXPECT_FALSE(std::filesystem::exists(dir.path() / "engg" / name));
     }
 }
 
@@ -200,6 +204,61 @@ TEST(ContextGeneratorTest, CleansUpTempJsonOnApiFailure) {
     EXPECT_NE(res.errorMessage.find("Unauthorized"), std::string::npos);
     EXPECT_FALSE(std::filesystem::exists(dir.path() / "temp.json"));
     EXPECT_TRUE(std::filesystem::exists(dir.path() / "engg" / "responses.json"));
+    EXPECT_FALSE(std::filesystem::exists(dir.path() / "engg" / "sample.cpp"));
+}
+
+TEST(ContextGeneratorTest, SeparatesArtifactsByTargetFilename) {
+    ScopedTempDir dir;
+    const auto alphaFile = dir.path() / "alpha.cpp";
+    const auto betaFile = dir.path() / "beta.cpp";
+    writeText(alphaFile, "int alpha() { return 1; }\n");
+    writeText(betaFile, "int beta() { return 2; }\n");
+    writeText(dir.path() / "instructions.json", R"({"prompt":"analyze"})");
+    writeText(dir.path() / "barebones.json", R"({"file1":{"name":"file.info"}})");
+
+    auto makeResponse = [](const std::string& role) {
+        const nlohmann::json artifacts = {
+            {"file.info", {{"language", "C++"}, {"role", role}}},
+            {"meta.file.info", {{"architectural_role", role}}},
+            {"gotcha.file.context", {{"assumptions", {role}}}},
+            {"agent.context", {{"modification_guidance", role}}}
+        };
+        return nlohmann::json{
+            {"candidates", nlohmann::json::array({
+                {
+                    {"content", {
+                        {"parts", nlohmann::json::array({
+                            {{"text", artifacts.dump()}}
+                        })}
+                    }}
+                }
+            })}
+        }.dump();
+    };
+
+    MockGeminiTransport transport;
+    ApiConfig cfg;
+    cfg.apiKey = "unit-test-key";
+    cfg.endpoint = "gemini-3-flash-preview";
+
+    transport.nextResponse = HttpResponse{200, makeResponse("alpha-role"), ""};
+    const GenerationResult resAlpha = ContextGenerator::generate(dir.path(), alphaFile, cfg, transport);
+    ASSERT_TRUE(resAlpha.ok) << resAlpha.errorMessage;
+
+    transport.nextResponse = HttpResponse{200, makeResponse("beta-role"), ""};
+    const GenerationResult resBeta = ContextGenerator::generate(dir.path(), betaFile, cfg, transport);
+    ASSERT_TRUE(resBeta.ok) << resBeta.errorMessage;
+
+    EXPECT_EQ(resAlpha.artifactDir, dir.path() / "engg" / "alpha.cpp");
+    EXPECT_EQ(resBeta.artifactDir, dir.path() / "engg" / "beta.cpp");
+    for (const auto name : OutputParser::kArtifactNames) {
+        const auto pAlpha = dir.path() / "engg" / "alpha.cpp" / name;
+        const auto pBeta = dir.path() / "engg" / "beta.cpp" / name;
+        EXPECT_TRUE(std::filesystem::exists(pAlpha)) << pAlpha.string();
+        EXPECT_TRUE(std::filesystem::exists(pBeta)) << pBeta.string();
+        EXPECT_NE(readText(pAlpha).find("alpha-role"), std::string::npos);
+        EXPECT_NE(readText(pBeta).find("beta-role"), std::string::npos);
+    }
 }
 
 }

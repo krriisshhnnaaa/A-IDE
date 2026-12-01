@@ -263,8 +263,19 @@ GenerationResult ContextGenerator::generate(
         return result;
     }
 
+    const std::string fileDirName = targetFile.filename().string();
+    const auto fileOutputDir = enggDir / fileDirName;
+    std::filesystem::create_directories(fileOutputDir, ec);
+    if (ec) {
+        result.errorMessage =
+            "Failed to create output directory '" + fileOutputDir.string() + "': " + ec.message();
+        return result;
+    }
+    result.artifactDir = fileOutputDir;
+    result.logs.push_back("Created output directory: " + fileOutputDir.string());
+
     for (const auto& [name, content] : parsed.artifacts) {
-        const auto artifactPath = enggDir / name;
+        const auto artifactPath = fileOutputDir / name;
         if (!writeFileText(artifactPath, content + "\n", result.errorMessage)) {
             return result;
         }

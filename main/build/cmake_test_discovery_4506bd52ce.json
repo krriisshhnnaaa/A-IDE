@@ -1,5 +1,5 @@
 {
-  "tests": 17,
+  "tests": 18,
   "name": "AllTests",
   "testsuites": [
     {
@@ -121,7 +121,7 @@
     },
     {
       "name": "ContextGeneratorTest",
-      "tests": 2,
+      "tests": 3,
       "testsuite": [
         {
           "name": "ExecutesJqSendsBundleSavesEnggAndDeletesTempJson",
@@ -131,7 +131,12 @@
         {
           "name": "CleansUpTempJsonOnApiFailure",
           "file": "\/home\/krishnang\/startup\/code\/main\/tests\/ContextGenTest.cpp",
-          "line": 185
+          "line": 189
+        },
+        {
+          "name": "SeparatesArtifactsByTargetFilename",
+          "file": "\/home\/krishnang\/startup\/code\/main\/tests\/ContextGenTest.cpp",
+          "line": 210
         }
       ]
     }

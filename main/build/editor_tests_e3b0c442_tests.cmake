@@ -146,9 +146,18 @@ add_test([=[ContextGeneratorTest.CleansUpTempJsonOnApiFailure]=]  /home/krishnan
 set_tests_properties([=[ContextGeneratorTest.CleansUpTempJsonOnApiFailure]=]
   PROPERTIES
     
-    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:185]==]
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:189]==]
     WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
 )
-set(editor_tests_TESTS [==[BufferTest.LoadSaveRoundTrip]==] [==[BufferTest.SearchForwardAndBackwardWithWrap]==] [==[UndoStackTest.GroupedUndoAndRedo]==] [==[SyntaxTest.LanguageDetection]==] [==[SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments]==] [==[SyntaxTest.OverlaysSearchMatches]==] [==[InputDecoderTest.ParsesEscapeAndArrowSequences]==] [==[EditorTest.InsertAutoIndentAndUndoRedo]==] [==[EditorTest.MotionsYankDeletePasteAndSearch]==] [==[EditorTest.DirtyQuitProtectionAndSaveQuit]==] [==[EditorTest.GenCommandInvokesHandlerAndReportsErrors]==] [==[ConfigManagerTest.LoadsAndSavesEnvFile]==] [==[ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing]==] [==[OutputParserTest.ParsesFencedAndDirectJsonResponses]==] [==[OutputParserTest.ReportsApiErrorsAndMalformedJson]==] [==[ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson]==] [==[ContextGeneratorTest.CleansUpTempJsonOnApiFailure]==])
+add_test([=[ContextGeneratorTest.SeparatesArtifactsByTargetFilename]=]  /home/krishnang/startup/code/main/build/editor_tests [==[--gtest_filter=ContextGeneratorTest.SeparatesArtifactsByTargetFilename]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ContextGeneratorTest.SeparatesArtifactsByTargetFilename]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/krishnang/startup/code/main/tests/ContextGenTest.cpp:210]==]
+    WORKING_DIRECTORY [==[/home/krishnang/startup/code/main/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+set(editor_tests_TESTS [==[BufferTest.LoadSaveRoundTrip]==] [==[BufferTest.SearchForwardAndBackwardWithWrap]==] [==[UndoStackTest.GroupedUndoAndRedo]==] [==[SyntaxTest.LanguageDetection]==] [==[SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments]==] [==[SyntaxTest.OverlaysSearchMatches]==] [==[InputDecoderTest.ParsesEscapeAndArrowSequences]==] [==[EditorTest.InsertAutoIndentAndUndoRedo]==] [==[EditorTest.MotionsYankDeletePasteAndSearch]==] [==[EditorTest.DirtyQuitProtectionAndSaveQuit]==] [==[EditorTest.GenCommandInvokesHandlerAndReportsErrors]==] [==[ConfigManagerTest.LoadsAndSavesEnvFile]==] [==[ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing]==] [==[OutputParserTest.ParsesFencedAndDirectJsonResponses]==] [==[OutputParserTest.ReportsApiErrorsAndMalformedJson]==] [==[ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson]==] [==[ContextGeneratorTest.CleansUpTempJsonOnApiFailure]==] [==[ContextGeneratorTest.SeparatesArtifactsByTargetFilename]==])

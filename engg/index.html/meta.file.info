@@ -1,0 +1,43 @@
+{
+  "architectural_role": "Serving as the main index file, it defines the global layout (Header, Hero, Activity, Services, Footer) and acts as the host for several client-side micro-features (Terminal, GitHub Feed, Animations).",
+  "config_keys": "None explicitly defined in source.",
+  "constants": [
+    "Breakpoint for mobile: 767px",
+    "Live sync color: #4cc38a"
+  ],
+  "data_shapes": "The terminal expects a structured container with .terminal-output and .terminal-input classes. The activity feeds expect target IDs (github-activity, blog-activity) for DOM injection.",
+  "database_access": "None (data is fetched via external JS scripts).",
+  "dependencies": [
+    "dist/output.css",
+    "dist/bundle.css",
+    "CSS/style.css",
+    "Interactive-Elements/bg-animations.js",
+    "Interactive-Elements/terminal.js",
+    "Interactive-Elements/activity-github.js",
+    "Interactive-Elements/activity-blog.js",
+    "dist/bundle.js"
+  ],
+  "enums": "None",
+  "environment_variables": "None (client-side static file).",
+  "file_io": [
+    "logo.jpg (Icon)",
+    "work.jpg (Image)",
+    "work_audio.mp3 (Audio)",
+    "resume.pdf (Downloadable asset)"
+  ],
+  "global_state": "window.va (Vercel Analytics queue); window.vaq (Analytics arguments array).",
+  "imported_functions": [
+    "initBackgroundAnimations",
+    "initTerminal",
+    "initGitHubActivity",
+    "initBlogActivity"
+  ],
+  "internal_modules": "Interactive-Elements directory containing component-specific logic.",
+  "models": "None",
+  "schemas": "None",
+  "side_effects": [
+    "Modifies DOM elements via script injection.",
+    "Plays audio on mobile devices upon user interaction.",
+    "Initiates network requests via Vercel Insights and activity scripts."
+  ]
+}

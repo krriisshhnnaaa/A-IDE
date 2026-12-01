@@ -1,10 +1,10 @@
-Start testing: Nov 30 15:31 IST
+Start testing: Dec 01 10:49 IST
 ----------------------------------------------------------
-1/17 Testing: BufferTest.LoadSaveRoundTrip
-1/17 Test: BufferTest.LoadSaveRoundTrip
+1/18 Testing: BufferTest.LoadSaveRoundTrip
+1/18 Test: BufferTest.LoadSaveRoundTrip
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=BufferTest.LoadSaveRoundTrip" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"BufferTest.LoadSaveRoundTrip" start time: Nov 30 15:31 IST
+"BufferTest.LoadSaveRoundTrip" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -23,15 +23,15 @@ Note: Google Test filter = BufferTest.LoadSaveRoundTrip
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"BufferTest.LoadSaveRoundTrip" end time: Nov 30 15:31 IST
+"BufferTest.LoadSaveRoundTrip" end time: Dec 01 10:49 IST
 "BufferTest.LoadSaveRoundTrip" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/17 Testing: BufferTest.SearchForwardAndBackwardWithWrap
-2/17 Test: BufferTest.SearchForwardAndBackwardWithWrap
+2/18 Testing: BufferTest.SearchForwardAndBackwardWithWrap
+2/18 Test: BufferTest.SearchForwardAndBackwardWithWrap
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=BufferTest.SearchForwardAndBackwardWithWrap" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"BufferTest.SearchForwardAndBackwardWithWrap" start time: Nov 30 15:31 IST
+"BufferTest.SearchForwardAndBackwardWithWrap" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -50,15 +50,15 @@ Note: Google Test filter = BufferTest.SearchForwardAndBackwardWithWrap
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"BufferTest.SearchForwardAndBackwardWithWrap" end time: Nov 30 15:31 IST
+"BufferTest.SearchForwardAndBackwardWithWrap" end time: Dec 01 10:49 IST
 "BufferTest.SearchForwardAndBackwardWithWrap" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/17 Testing: UndoStackTest.GroupedUndoAndRedo
-3/17 Test: UndoStackTest.GroupedUndoAndRedo
+3/18 Testing: UndoStackTest.GroupedUndoAndRedo
+3/18 Test: UndoStackTest.GroupedUndoAndRedo
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=UndoStackTest.GroupedUndoAndRedo" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"UndoStackTest.GroupedUndoAndRedo" start time: Nov 30 15:31 IST
+"UndoStackTest.GroupedUndoAndRedo" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -74,18 +74,18 @@ Note: Google Test filter = UndoStackTest.GroupedUndoAndRedo
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"UndoStackTest.GroupedUndoAndRedo" end time: Nov 30 15:31 IST
+"UndoStackTest.GroupedUndoAndRedo" end time: Dec 01 10:49 IST
 "UndoStackTest.GroupedUndoAndRedo" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/17 Testing: SyntaxTest.LanguageDetection
-4/17 Test: SyntaxTest.LanguageDetection
+4/18 Testing: SyntaxTest.LanguageDetection
+4/18 Test: SyntaxTest.LanguageDetection
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=SyntaxTest.LanguageDetection" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"SyntaxTest.LanguageDetection" start time: Nov 30 15:31 IST
+"SyntaxTest.LanguageDetection" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -101,18 +101,18 @@ Note: Google Test filter = SyntaxTest.LanguageDetection
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"SyntaxTest.LanguageDetection" end time: Nov 30 15:31 IST
+"SyntaxTest.LanguageDetection" end time: Dec 01 10:49 IST
 "SyntaxTest.LanguageDetection" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-5/17 Testing: SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments
-5/17 Test: SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments
+5/18 Testing: SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments
+5/18 Test: SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments" start time: Nov 30 15:31 IST
+"SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -128,18 +128,18 @@ Note: Google Test filter = SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndCo
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments" end time: Nov 30 15:31 IST
+"SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments" end time: Dec 01 10:49 IST
 "SyntaxTest.HighlightsKeywordsTypesStringsNumbersAndComments" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-6/17 Testing: SyntaxTest.OverlaysSearchMatches
-6/17 Test: SyntaxTest.OverlaysSearchMatches
+6/18 Testing: SyntaxTest.OverlaysSearchMatches
+6/18 Test: SyntaxTest.OverlaysSearchMatches
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=SyntaxTest.OverlaysSearchMatches" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"SyntaxTest.OverlaysSearchMatches" start time: Nov 30 15:31 IST
+"SyntaxTest.OverlaysSearchMatches" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -158,15 +158,15 @@ Note: Google Test filter = SyntaxTest.OverlaysSearchMatches
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"SyntaxTest.OverlaysSearchMatches" end time: Nov 30 15:31 IST
+"SyntaxTest.OverlaysSearchMatches" end time: Dec 01 10:49 IST
 "SyntaxTest.OverlaysSearchMatches" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-7/17 Testing: InputDecoderTest.ParsesEscapeAndArrowSequences
-7/17 Test: InputDecoderTest.ParsesEscapeAndArrowSequences
+7/18 Testing: InputDecoderTest.ParsesEscapeAndArrowSequences
+7/18 Test: InputDecoderTest.ParsesEscapeAndArrowSequences
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=InputDecoderTest.ParsesEscapeAndArrowSequences" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"InputDecoderTest.ParsesEscapeAndArrowSequences" start time: Nov 30 15:31 IST
+"InputDecoderTest.ParsesEscapeAndArrowSequences" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -182,18 +182,18 @@ Note: Google Test filter = InputDecoderTest.ParsesEscapeAndArrowSequences
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"InputDecoderTest.ParsesEscapeAndArrowSequences" end time: Nov 30 15:31 IST
+"InputDecoderTest.ParsesEscapeAndArrowSequences" end time: Dec 01 10:49 IST
 "InputDecoderTest.ParsesEscapeAndArrowSequences" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-8/17 Testing: EditorTest.InsertAutoIndentAndUndoRedo
-8/17 Test: EditorTest.InsertAutoIndentAndUndoRedo
+8/18 Testing: EditorTest.InsertAutoIndentAndUndoRedo
+8/18 Test: EditorTest.InsertAutoIndentAndUndoRedo
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=EditorTest.InsertAutoIndentAndUndoRedo" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"EditorTest.InsertAutoIndentAndUndoRedo" start time: Nov 30 15:31 IST
+"EditorTest.InsertAutoIndentAndUndoRedo" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -209,18 +209,18 @@ Note: Google Test filter = EditorTest.InsertAutoIndentAndUndoRedo
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"EditorTest.InsertAutoIndentAndUndoRedo" end time: Nov 30 15:31 IST
+"EditorTest.InsertAutoIndentAndUndoRedo" end time: Dec 01 10:49 IST
 "EditorTest.InsertAutoIndentAndUndoRedo" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-9/17 Testing: EditorTest.MotionsYankDeletePasteAndSearch
-9/17 Test: EditorTest.MotionsYankDeletePasteAndSearch
+9/18 Testing: EditorTest.MotionsYankDeletePasteAndSearch
+9/18 Test: EditorTest.MotionsYankDeletePasteAndSearch
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=EditorTest.MotionsYankDeletePasteAndSearch" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"EditorTest.MotionsYankDeletePasteAndSearch" start time: Nov 30 15:31 IST
+"EditorTest.MotionsYankDeletePasteAndSearch" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -239,15 +239,15 @@ Note: Google Test filter = EditorTest.MotionsYankDeletePasteAndSearch
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"EditorTest.MotionsYankDeletePasteAndSearch" end time: Nov 30 15:31 IST
+"EditorTest.MotionsYankDeletePasteAndSearch" end time: Dec 01 10:49 IST
 "EditorTest.MotionsYankDeletePasteAndSearch" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-10/17 Testing: EditorTest.DirtyQuitProtectionAndSaveQuit
-10/17 Test: EditorTest.DirtyQuitProtectionAndSaveQuit
+10/18 Testing: EditorTest.DirtyQuitProtectionAndSaveQuit
+10/18 Test: EditorTest.DirtyQuitProtectionAndSaveQuit
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=EditorTest.DirtyQuitProtectionAndSaveQuit" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"EditorTest.DirtyQuitProtectionAndSaveQuit" start time: Nov 30 15:31 IST
+"EditorTest.DirtyQuitProtectionAndSaveQuit" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -266,15 +266,15 @@ Note: Google Test filter = EditorTest.DirtyQuitProtectionAndSaveQuit
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"EditorTest.DirtyQuitProtectionAndSaveQuit" end time: Nov 30 15:31 IST
+"EditorTest.DirtyQuitProtectionAndSaveQuit" end time: Dec 01 10:49 IST
 "EditorTest.DirtyQuitProtectionAndSaveQuit" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-11/17 Testing: EditorTest.GenCommandInvokesHandlerAndReportsErrors
-11/17 Test: EditorTest.GenCommandInvokesHandlerAndReportsErrors
+11/18 Testing: EditorTest.GenCommandInvokesHandlerAndReportsErrors
+11/18 Test: EditorTest.GenCommandInvokesHandlerAndReportsErrors
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=EditorTest.GenCommandInvokesHandlerAndReportsErrors" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"EditorTest.GenCommandInvokesHandlerAndReportsErrors" start time: Nov 30 15:31 IST
+"EditorTest.GenCommandInvokesHandlerAndReportsErrors" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -290,18 +290,18 @@ Note: Google Test filter = EditorTest.GenCommandInvokesHandlerAndReportsErrors
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"EditorTest.GenCommandInvokesHandlerAndReportsErrors" end time: Nov 30 15:31 IST
+"EditorTest.GenCommandInvokesHandlerAndReportsErrors" end time: Dec 01 10:49 IST
 "EditorTest.GenCommandInvokesHandlerAndReportsErrors" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-12/17 Testing: ConfigManagerTest.LoadsAndSavesEnvFile
-12/17 Test: ConfigManagerTest.LoadsAndSavesEnvFile
+12/18 Testing: ConfigManagerTest.LoadsAndSavesEnvFile
+12/18 Test: ConfigManagerTest.LoadsAndSavesEnvFile
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=ConfigManagerTest.LoadsAndSavesEnvFile" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"ConfigManagerTest.LoadsAndSavesEnvFile" start time: Nov 30 15:31 IST
+"ConfigManagerTest.LoadsAndSavesEnvFile" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -317,18 +317,18 @@ Note: Google Test filter = ConfigManagerTest.LoadsAndSavesEnvFile
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ConfigManagerTest.LoadsAndSavesEnvFile" end time: Nov 30 15:31 IST
+"ConfigManagerTest.LoadsAndSavesEnvFile" end time: Dec 01 10:49 IST
 "ConfigManagerTest.LoadsAndSavesEnvFile" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-13/17 Testing: ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing
-13/17 Test: ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing
+13/18 Testing: ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing
+13/18 Test: ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing" start time: Nov 30 15:31 IST
+"ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -347,15 +347,15 @@ Note: Google Test filter = ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing" end time: Nov 30 15:31 IST
+"ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing" end time: Dec 01 10:49 IST
 "ConfigManagerTest.FallsBackToAgyInfoWhenEnvMissing" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-14/17 Testing: OutputParserTest.ParsesFencedAndDirectJsonResponses
-14/17 Test: OutputParserTest.ParsesFencedAndDirectJsonResponses
+14/18 Testing: OutputParserTest.ParsesFencedAndDirectJsonResponses
+14/18 Test: OutputParserTest.ParsesFencedAndDirectJsonResponses
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=OutputParserTest.ParsesFencedAndDirectJsonResponses" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"OutputParserTest.ParsesFencedAndDirectJsonResponses" start time: Nov 30 15:31 IST
+"OutputParserTest.ParsesFencedAndDirectJsonResponses" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -374,15 +374,15 @@ Note: Google Test filter = OutputParserTest.ParsesFencedAndDirectJsonResponses
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"OutputParserTest.ParsesFencedAndDirectJsonResponses" end time: Nov 30 15:31 IST
+"OutputParserTest.ParsesFencedAndDirectJsonResponses" end time: Dec 01 10:49 IST
 "OutputParserTest.ParsesFencedAndDirectJsonResponses" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-15/17 Testing: OutputParserTest.ReportsApiErrorsAndMalformedJson
-15/17 Test: OutputParserTest.ReportsApiErrorsAndMalformedJson
+15/18 Testing: OutputParserTest.ReportsApiErrorsAndMalformedJson
+15/18 Test: OutputParserTest.ReportsApiErrorsAndMalformedJson
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=OutputParserTest.ReportsApiErrorsAndMalformedJson" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"OutputParserTest.ReportsApiErrorsAndMalformedJson" start time: Nov 30 15:31 IST
+"OutputParserTest.ReportsApiErrorsAndMalformedJson" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -401,15 +401,15 @@ Note: Google Test filter = OutputParserTest.ReportsApiErrorsAndMalformedJson
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"OutputParserTest.ReportsApiErrorsAndMalformedJson" end time: Nov 30 15:31 IST
+"OutputParserTest.ReportsApiErrorsAndMalformedJson" end time: Dec 01 10:49 IST
 "OutputParserTest.ReportsApiErrorsAndMalformedJson" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-16/17 Testing: ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson
-16/17 Test: ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson
+16/18 Testing: ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson
+16/18 Test: ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson" start time: Nov 30 15:31 IST
+"ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -428,15 +428,15 @@ Note: Google Test filter = ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAn
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson" end time: Nov 30 15:31 IST
+"ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson" end time: Dec 01 10:49 IST
 "ContextGeneratorTest.ExecutesJqSendsBundleSavesEnggAndDeletesTempJson" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-17/17 Testing: ContextGeneratorTest.CleansUpTempJsonOnApiFailure
-17/17 Test: ContextGeneratorTest.CleansUpTempJsonOnApiFailure
+17/18 Testing: ContextGeneratorTest.CleansUpTempJsonOnApiFailure
+17/18 Test: ContextGeneratorTest.CleansUpTempJsonOnApiFailure
 Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=ContextGeneratorTest.CleansUpTempJsonOnApiFailure" "--gtest_also_run_disabled_tests"
 Directory: /home/krishnang/startup/code/main/build
-"ContextGeneratorTest.CleansUpTempJsonOnApiFailure" start time: Nov 30 15:31 IST
+"ContextGeneratorTest.CleansUpTempJsonOnApiFailure" start time: Dec 01 10:49 IST
 Output:
 ----------------------------------------------------------
 Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
@@ -455,8 +455,35 @@ Note: Google Test filter = ContextGeneratorTest.CleansUpTempJsonOnApiFailure
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"ContextGeneratorTest.CleansUpTempJsonOnApiFailure" end time: Nov 30 15:31 IST
+"ContextGeneratorTest.CleansUpTempJsonOnApiFailure" end time: Dec 01 10:49 IST
 "ContextGeneratorTest.CleansUpTempJsonOnApiFailure" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Nov 30 15:31 IST
+18/18 Testing: ContextGeneratorTest.SeparatesArtifactsByTargetFilename
+18/18 Test: ContextGeneratorTest.SeparatesArtifactsByTargetFilename
+Command: "/home/krishnang/startup/code/main/build/editor_tests" "--gtest_filter=ContextGeneratorTest.SeparatesArtifactsByTargetFilename" "--gtest_also_run_disabled_tests"
+Directory: /home/krishnang/startup/code/main/build
+"ContextGeneratorTest.SeparatesArtifactsByTargetFilename" start time: Dec 01 10:49 IST
+Output:
+----------------------------------------------------------
+Running main() from /usr/src/debug/gtest/googletest-1.18.0/googletest/src/gtest_main.cc
+Note: Google Test filter = ContextGeneratorTest.SeparatesArtifactsByTargetFilename
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ContextGeneratorTest
+[ RUN      ] ContextGeneratorTest.SeparatesArtifactsByTargetFilename
+[       OK ] ContextGeneratorTest.SeparatesArtifactsByTargetFilename (6 ms)
+[----------] 1 test from ContextGeneratorTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (6 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ContextGeneratorTest.SeparatesArtifactsByTargetFilename" end time: Dec 01 10:49 IST
+"ContextGeneratorTest.SeparatesArtifactsByTargetFilename" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 01 10:49 IST

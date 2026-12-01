@@ -1,0 +1,23 @@
+{
+  "error_handling": "The embedded mobile audio script uses a try-catch block and Promise rejection handling (.catch) to manage browsers that block autoplay. It falls back to a gesture-based 'unlock' mechanism using 'touchend', 'click', and 'keydown' events.",
+  "exported_classes": "None",
+  "exported_functions": "None",
+  "language": "HTML5",
+  "libraries": [
+    "Tailwind CSS",
+    "Google Fonts (Inter, JetBrains Mono)",
+    "Vercel Web Analytics",
+    "Font Awesome (implied via SVG icons)"
+  ],
+  "naming_style": "Kebab-case for IDs and CSS classes; camelCase for embedded JavaScript variables and function names.",
+  "pointers": [
+    "#mobile-work-only (Line 28): Mobile-specific overlay.",
+    "#root (Line 73): Main container for the website content.",
+    "#terminal-widget (Line 139): Hook for the interactive CLI component.",
+    "#github-activity (Line 173): Target container for dynamic GitHub feed injection.",
+    "#blog-activity (Line 192): Target container for dynamic writing/blog feed injection.",
+    "DOMContentLoaded listener (Line 254): Entry point for initializing external interactive components."
+  ],
+  "role": "Root entry point and primary UI structure for the krishnang.dev portfolio website. It orchestrates layout, styling, and the initialization of interactive JavaScript modules.",
+  "signatures": "N/A - Structural HTML markup with self-invoking JavaScript (IIFE) for mobile audio logic."
+}
